@@ -1,9 +1,9 @@
-Principal Component Analysis (PCA)
-Overview
+# Principal Component Analysis (PCA)
+# Overview
 Principal Component Analysis (PCA) is a dimensionality-reduction technique. It transforms a dataset into a new coordinate system whose axes are ordered by the amount of variation they capture.
 
 The new axes are called principal components. The first principal component captures the greatest possible variance, and each following component captures the greatest remaining variance while being orthogonal to the previous components.
-Why PCA?
+# Why PCA?
 Datasets may contain many features, some of which are correlated or redundant. PCA can help to:
 - Represent data using fewer dimensions.
 - Reduce redundancy caused by correlated features.
