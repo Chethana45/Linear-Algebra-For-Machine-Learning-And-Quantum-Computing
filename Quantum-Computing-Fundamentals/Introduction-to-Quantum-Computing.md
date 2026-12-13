@@ -1,6 +1,6 @@
 
-#Introduction to Quantum Computing
-#What is Quantum Computing?
+# Introduction to Quantum Computing
+# What is Quantum Computing?
 Quantum computing is a model of computation based on principles of quantum mechanics. Classical computers process information using bits (0 or 1), while quantum computers use quantum bits, or qubits.
 
 A qubit can be represented as a combination of two computational basis states:
